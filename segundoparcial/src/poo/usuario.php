@@ -15,6 +15,8 @@ class Usuario implements IUsuario
     public $perfil;
     public $apellido;
 
+    public $test;
+
     public function AltaUsuario(Request $request, Response $response, array $args): Response 
 	{
         $arrayDeParametros = $request->getParsedBody();
